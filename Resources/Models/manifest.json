@@ -1,0 +1,15 @@
+{
+  "mlx": "0.32.5",
+  "sampleRate": 44100,
+  "stems": [
+    "vocals",
+    "drums",
+    "bass",
+    "other"
+  ],
+  "draft": "7424e39e1290fb83e31430de38ff4bbdca369c0c2bfe4f5f292c9f5ec1d0ffa3",
+  "draftWeights": "339d267a7a6983a11eedbdc00413c602a65e9b9103f695fb5c2b2a481cd9d297",
+  "draftConfig": "23657b19db14771aecf366ceedbf846c1386836c10043c97f4569acf05526b78",
+  "encoder": "4ce6d24dfb1fbebca9ba8804666e50ccac04103fad023bf760ab378b206d80e0",
+  "separator": "8507bb6e2c3ed6db80ee2cba7a7413521d7b41957dc37ed3f7692ccbd7051e4e"
+}

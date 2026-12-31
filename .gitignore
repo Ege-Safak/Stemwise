@@ -1,0 +1,34 @@
+# SwiftPM and macOS
+/.build/
+/.swiftpm/
+*.app/
+*.dSYM/
+xcuserdata/
+*.xcuserstate
+.DS_Store
+
+# Generated models, checkpoints and local benchmark audio
+/Resources/Models/*
+!/Resources/Models/manifest.json
+/Tests/Fixtures/
+/checkpoints/
+*.mlxfn
+*.safetensors
+*.pt
+*.pth
+
+# Python tooling
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local settings and signing credentials
+.env
+.env.*
+!.env.example
+*.p12
+*.p8
+
+# Distribution archives
+*.dmg
+*.zip
